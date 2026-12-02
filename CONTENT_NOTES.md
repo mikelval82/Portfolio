@@ -76,3 +76,10 @@ The owner helped locate the full IWINAC 2022 proceedings on their Debian compute
 The case now includes a source-based architecture diagram with two output paths, hardware and software components, three engineering trade-offs, the published processing rates and the behavioural study's protocol and limitations. The paper's five-volunteer simulated-vision evaluation is explicitly separate from the intracortical design and later clinical reporting. Source sections and figure numbers are recorded in `case-studies/hero-and-neuroengineering.md`.
 
 An unchanged chapter extract is provided locally to the owner outside the website repository. The site links to the publication DOI rather than hosting the PDF. CV files are unchanged; no deployment was performed.
+
+## Current assignment and CV refresh — 2026-12-02
+
+- Owner update: since October 2026 assigned by TMC to RSI (Rural Servicios Informáticos), designing the ontology (RDF/OWL) and Neo4j graph model for a multi-agent GraphRAG system built on Google LLMs. The owner authorised naming RSI publicly. Inditex is listed as the previous assignment, ending August 2026.
+- Owner confirmed that "Led MindFrameAI" is accurate for the 2024–2025 LabLENI period.
+- Added the December 2026 IDIBE (UMH) training course for researchers to the About section and CV.
+- Replaced the downloadable CV with a regenerated two-page version (editable source: `Mikel_Val_Calvo_CV.docx` in Professional-Profile). It adds the points above and corrects the NeuroSorter description (graph-based clustering, not CNN-based), in line with the site.
